@@ -8,6 +8,7 @@ body {
     font-family: 'DM Sans', sans-serif;
     color: #394735;
 }
+
 /* HEADER & NAVBAR */
 header {
     background: #F8F5EC;
@@ -31,7 +32,7 @@ header {
     color: #53634D;
     text-decoration: none;
     text-transform: uppercase;
-letter-spacing: 2px;
+    letter-spacing: 2px;
 }
 
 .logo span {
@@ -165,7 +166,7 @@ letter-spacing: 2px;
     transition: 0.35s ease;
     border: none;
     box-shadow: 0 5px 18px rgba(83, 99, 77, 0.04);
-        text-decoration: none;
+    text-decoration: none;
     color: inherit;
 }
 
@@ -217,7 +218,7 @@ letter-spacing: 2px;
     position: relative;
 }
 
-.about-section > p:first-child {
+.about-section>p:first-child {
     color: #718568;
     font-size: 11px;
     letter-spacing: 3px;
@@ -232,7 +233,7 @@ letter-spacing: 2px;
     margin-bottom: 22px;
 }
 
-.about-section > p:last-child {
+.about-section>p:last-child {
     color: #687263;
     font-size: 15px;
     line-height: 2;
@@ -267,7 +268,7 @@ footer p {
 footer p:last-child {
     margin-top: 25px;
     padding-top: 20px;
-    border-top: 1px solid rgba(255,255,255,0.15);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 /* MOBILE RESPONSIVE */
@@ -309,6 +310,7 @@ footer p:last-child {
 .login-btn:hover {
     color: #394735;
 }
+
 .signup-btn {
     display: inline-block;
     text-decoration: none;
@@ -363,6 +365,7 @@ footer p:last-child {
         justify-content: center;
         gap: 12px;
     }
+
     .hero {
         flex-direction: column;
         padding: 55px 7%;
@@ -381,15 +384,18 @@ footer p:last-child {
     .about-section h2 {
         font-size: 28px;
     }
+
     .login-btn,
     .signup-btn {
         font-size: 13px;
         padding: 10px 17px;
     }
 }
+
 html {
     scroll-behavior: smooth;
 }
+
 /* LOGIN POPUP */
 
 .login-popup {
@@ -415,7 +421,7 @@ html {
     border-radius: 20px;
     text-align: center;
     position: relative;
-    box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
 }
 
 .login-box h2 {
@@ -471,6 +477,7 @@ html {
 .popup-login-btn:hover {
     background: #53634D;
 }
+
 /* SIGN UP POPUP */
 
 .signup-popup {
@@ -496,7 +503,7 @@ html {
     border-radius: 20px;
     text-align: center;
     position: relative;
-    box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
 }
 
 .signup-box h2 {
@@ -541,6 +548,7 @@ html {
 .popup-signup-btn:hover {
     background: #53634D;
 }
+
 /* PASSWORD TOGGLE BUTTONS */
 
 #toggleLoginPassword,
@@ -613,7 +621,7 @@ html {
     border-radius: 18px;
     text-align: center;
     border: 1px solid #A8B89A;
-    box-shadow: 0 15px 50px rgba(0,0,0,0.2);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
     animation: welcomeAppear 0.4s ease;
 }
 
@@ -715,7 +723,7 @@ html {
     color: #D5C49A;
 }
 
-.footer-about > p:first-of-type {
+.footer-about>p:first-of-type {
     letter-spacing: 2px;
     font-size: 12px;
     margin-bottom: 20px;
@@ -828,5 +836,28 @@ html {
         flex-direction: column;
         gap: 8px;
     }
+}
+@media (max-width: 768px) {
 
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .events-section {
+        width: 100%;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .event-categories {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .event-card {
+        width: 100%;
+        min-width: 0;
+    }
 }
