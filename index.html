@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> POP THEORY | Events & Celebrations </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#" class="logo">POP THEORY<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Explore Events</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+
+           
+<div class="nav-buttons" id="navButtons">
+
+    <button class="login-btn" id="loginBtn">Login</button>
+
+    <a href="#events" class="signup-btn" id="getStartedBtn">
+        Get Started
+    </a>
+
+</div>
+
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-heading">MAKE EVERY MOMENT SPECIAL</p>
+
+            <h1>
+                Big Ideas.<br>
+                Beautiful <span>Events.</span>
+            </h1>
+
+            <p class="hero-description">
+                We turn your special moments into unforgettable
+                experiences. From dream weddings to exciting
+                celebrations, let's make it happen!
+            </p>
+
+            <a href="#events" class="explore-btn">
+                Explore Our Events →
+            </a>
+
+
+        </div>
+
+        <div class="hero-image">
+
+        </div>
+
+    </section>
+
+
+    <!-- Event Categories -->
+    <section class="events-section" id="events">
+
+        <div class="section-heading">
+            <p>FIND YOUR OCCASION</p>
+            <h2>What are we celebrating?</h2>
+        </div>
+
+        <div class="event-categories">
+
+           <a href="weddings.html" class="event-card" target="_blank">
+    <span>💍</span>
+    <h3>Weddings</h3>
+    <p>Plan your dream wedding.</p>
+</a>
+
+            <a href="birthday.html" class="event-card" target="_blank">
+    <span>🎂</span>
+    <h3>Birthdays</h3>
+    <p>Celebrate another year.</p>
+</a>
+
+            <a href="engagement.html" class="event-card" target="_blank">
+    <span>💐</span>
+    <h3>Engagements</h3>
+    <p>Make your special day memorable.</p>
+</a>
+
+            <a href="corporate.html" class="event-card" target="_blank">
+    <span>🥂</span>
+    <h3>Corporate</h3>
+    <p>Organize professional events.</p>
+</a>
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <p>THE STORY BEHIND THE CELEBRATION</p>
+
+        <h2>We Make Moments Matter.</h2>
+
+        <p>
+            At POP THEORY, we believe every celebration
+            deserves to be unforgettable. We bring your ideas
+            to life with thoughtful planning, creative details
+            and experiences worth remembering.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>POP THEORY<span>.</span></h2>
+            <p>Plan. Organize. Celebrate.</p>
+            <p class="footer-description">
+                We turn your special moments into beautifully planned
+                celebrations. From intimate gatherings to grand events,
+                we're here to make every occasion memorable.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#events">Our Events</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Our Events</h3>
+            <a href="weddings.html">Weddings</a>
+            <a href="birthday.html">Birthdays</a>
+            <a href="engagement.html">Engagements</a>
+            <a href="corporate.html">Corporate Events</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Get In Touch</h3>
+            <p>Have an event in mind?</p>
+            <p>Explore our event pages and use the booking form to start planning your celebration.</p>
+            <a href="index.html#events" class="footer-contact-btn">
+                Explore Events →
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 POP THEORY. All rights reserved.</p>
+        <p>Made for moments that matter.</p>
+    </div>
+
+</footer>
+    <div class="login-popup" id="loginPopup">
+        <div class="login-box">
+            <button class="close-btn" id="closeLogin">&times;</button>
+
+            <h2>Welcome Back!</h2>
+<p>Login to POP THEORY</p>
+
+<form id="loginForm">
+    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+<input type="password" id="loginPassword" placeholder="Enter your password" minlength="8" required>
+    <button type="button" id="toggleLoginPassword">Show Password</button>
+
+    <button type="submit" class="popup-login-btn">Login</button>
+</form>
+<p class="switch-text">
+    Don't have an account?
+    <a href="#" id="openSignup">Sign Up</a>
+</p>
+        </div>
+    </div>
+    <!-- SIGN UP POPUP -->
+
+    <div class="signup-popup" id="signupPopup">
+        <div class="signup-box">
+
+            <button class="close-btn" id="closeSignup">&times;</button>
+
+            <h2>Create Account</h2>
+            <p>Join the POP THEORY experience!</p>
+
+            <form id="signupForm">
+    <input type="text" id="signupName" placeholder="Enter your full name" required>
+
+    <input type="email" id="signupEmail" placeholder="Enter your email" required>
+
+    <input type="password" id="signupPassword" placeholder="Create a password" minlength="8" required>
+    <div class="password-strength">
+    <div id="strengthBar"></div>
+</div>
+
+<p id="strengthText"></p>
+
+    <button type="button" id="toggleSignupPassword">Show Password</button>
+
+    <button type="submit" class="popup-signup-btn">Create Account</button>
+</form>
+<p class="switch-text">
+    Already have an account?
+    <a href="#" id="openLogin">Login</a>
+</p>
+        </div>
+    </div>
+     
+
+<!-- WELCOME POPUP -->
+
+<div class="welcome-popup" id="welcomePopup">
+
+    <div class="welcome-box">
+
+        <div class="welcome-icon">✦</div>
+
+        <h2 id="welcomeName">Hello!</h2>
+
+        <h3>WELCOME TO POP THEORY</h3>
+
+        <p>We're glad to have you here.</p>
+
+        <button id="welcomeClose">Let's Explore</button>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

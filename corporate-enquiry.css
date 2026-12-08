@@ -1,0 +1,243 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #F7F4ED;
+    color: #39463B;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* NAVIGATION */
+
+.enquiry-nav {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #E8E2D7;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: #39463B;
+}
+
+.logo span {
+    color: #D6A6A0;
+}
+
+.back-link {
+    color: #596456;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* MAIN LAYOUT */
+
+.enquiry-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 85px 30px;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 75px;
+    align-items: start;
+}
+
+.enquiry-intro {
+    position: sticky;
+    top: 50px;
+}
+
+.eyebrow {
+    color: #A17F69;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.enquiry-intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 62px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.enquiry-intro h1 span {
+    color: #A17F69;
+    font-style: italic;
+}
+
+.enquiry-intro > p:last-child {
+    color: #777D73;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 350px;
+}
+
+/* FORM */
+
+form {
+    background: white;
+    padding: 45px;
+    border: 1px solid #EAE5DA;
+    box-shadow: 0 15px 45px rgba(57, 70, 59, 0.06);
+}
+
+form h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.form-intro {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #4D574B;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #E5E1D8;
+    background: #FCFBF8;
+    outline: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: #39463B;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #A9B8A0;
+    background: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.full-width {
+    margin-top: 5px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    background: #39463B;
+    color: white;
+    font-size: 13px;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #788C75;
+}
+
+#enquiryMessage {
+    margin-top: 20px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 8%;
+    border-top: 1px solid #E8E2D7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer a {
+    color: #39463B;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #888;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .enquiry-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 55px 20px;
+    }
+
+    .enquiry-intro {
+        position: static;
+    }
+
+    form {
+        padding: 30px 22px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .enquiry-nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #66534b;
+    background: #fbf7f2;
+}
+
+.detail-hero {
+    min-height: 75vh;
+    background:
+        linear-gradient(rgba(65, 49, 42, 0.38), rgba(65, 49, 42, 0.38)),
+        url("eng3.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 8%;
+}
+
+.navbar h2 {
+    letter-spacing: 3px;
+    font-size: 23px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 125px 20px 90px;
+}
+
+.hero-content p,
+.section-label {
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.hero-content span {
+    font-size: 16px;
+}
+
+.detail-section {
+    text-align: center;
+    padding: 90px 12%;
+    background: #fbf7f2;
+}
+
+.detail-section h2,
+.features-section h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    margin: 18px 0;
+}
+
+.detail-section > p:last-child {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.features-section {
+    text-align: center;
+    padding: 80px 10%;
+    background: #fffdf9;
+}
+
+.features-intro {
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.features-grid div {
+    background: #f7eee5;
+    border: 1px solid #ead9c8;
+    padding: 25px 15px;
+    font-size: 15px;
+}
+
+.choose-btn,
+.submit-btn {
+    display: inline-block;
+    background: #a98268;
+    color: white;
+    padding: 15px 32px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.choose-btn:hover,
+.submit-btn:hover {
+    background: #89674f;
+}
+
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(50, 38, 32, 0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.popup-overlay.active {
+    display: flex;
+}
+
+.popup-box {
+    background: #fffaf5;
+    padding: 40px;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.close-popup {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #66534b;
+}
+
+.popup-box h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.popup-intro {
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddcfc2;
+    background: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .hero-content {
+        padding: 110px 18px 80px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .navbar {
+        padding: 22px 5%;
+    }
+
+    .navbar h2 {
+        font-size: 18px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .detail-section,
+    .features-section {
+        padding: 65px 7%;
+    }
+
+    .detail-section h2,
+    .features-section h2 {
+        font-size: 29px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .popup-box {
+        padding: 35px 22px;
+    }
+}

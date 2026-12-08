@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garden Romance | POP THEORY</title>
+    <link rel="stylesheet" href="engagement1.css">
+</head>
+<body>
+
+    <header class="detail-hero">
+        <nav class="navbar">
+            <h2>POP THEORY</h2>
+            <a href="engagement.html">Back to Engagements</a>
+        </nav>
+
+        <div class="hero-content">
+            <p>OUR SIGNATURE THEME</p>
+            <h1>Garden Romance</h1>
+            <span>A beautiful celebration surrounded by nature.</span>
+        </div>
+    </header>
+
+    <section class="detail-section">
+        <p class="section-label">THE EXPERIENCE</p>
+        <h2>A Celebration Full of Charm</h2>
+        <p>
+            Create unforgettable memories with a dreamy garden-inspired
+            engagement setup. Every detail is thoughtfully designed
+            to make your special day beautiful.
+        </p>
+    </section>
+
+    <section class="features-section">
+        <p class="section-label">EVERY DETAIL MATTERS</p>
+        <h2>What's Included</h2>
+
+        <p class="features-intro">
+            Everything thoughtfully arranged to create your perfect celebration.
+        </p>
+
+        <div class="features-grid">
+            <div>Beautiful Stage Decor</div>
+            <div>Floral Arrangements</div>
+            <div>Elegant Seating</div>
+            <div>Ambient Lighting</div>
+            <div>Welcome Signage</div>
+            <div>Couple's Seating Area</div>
+            <div>Table Styling</div>
+            <div>Entrance Decoration</div>
+        </div>
+
+        <a href="#" class="choose-btn">Choose This Theme</a>
+    </section>
+   
+    <!-- POPUP FORM -->
+
+    <div class="popup-overlay" id="enquiryPopup">
+        <div class="popup-box">
+
+            <button class="close-popup" id="closePopup">&times;</button>
+
+            <p class="section-label">LET'S MAKE IT SPECIAL</p>
+            <h2>Plan Your Celebration</h2>
+
+            <p class="popup-intro">
+                Tell us a little about your special day.
+            </p>
+
+            <form id="enquiryForm">
+
+                <div class="form-group">
+                    <label>Your Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+ <input
+    type="tel"
+    placeholder="03XXXXXXXXX"
+    pattern="[0-9]{11}"
+    maxlength="11"
+    minlength="11"
+    required
+>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Date</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Expected Guests</label>
+                    <select required>
+                        <option value="">Select guest count</option>
+                        <option>Under 50</option>
+                        <option>50 - 100</option>
+                        <option>100 - 200</option>
+                        <option>200 - 300</option>
+                        <option>300+</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Requirements</label>
+                    <textarea placeholder="Tell us about your ideas..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send Enquiry
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="engagement1.js"></script>
+
+</body>
+</html>

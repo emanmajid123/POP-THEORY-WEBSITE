@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Event | POP THEORY</title>
+    <link rel="stylesheet" href="corporate-enquiry.css">
+</head>
+<body>
+
+    <nav class="enquiry-nav">
+        <a href="corporate.html" class="logo">POP THEORY<span>.</span></a>
+        <a href="corporate.html" class="back-link">← Back to Corporate Events</a>
+    </nav>
+
+    <main class="enquiry-container">
+
+        <div class="enquiry-intro">
+            <p class="eyebrow">LET'S CREATE SOMETHING REMARKABLE</p>
+            <h1>Tell us about<br><span>your next event.</span></h1>
+            <p>Every great event starts with an idea. Share yours with us and let's make it happen.</p>
+        </div>
+
+        <form id="corporateEnquiryForm">
+
+            <h2>Event Enquiry</h2>
+            <p class="form-intro">Fill in the details below to get started.</p>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Your Name *</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Company Name *</label>
+                    <input type="text" placeholder="Enter company name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address *</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" placeholder="Enter phone number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Type *</label>
+                    <select required>
+                        <option value="">Select event type</option>
+                        <option>Corporate Conference</option>
+                        <option>Awards & Recognition</option>
+                        <option>Product Launch</option>
+                        <option>Corporate Gala</option>
+                        <option>Team Building</option>
+                        <option>Brand Activation</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Date *</label>
+                    <input type="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Expected Guests *</label>
+                    <select required>
+                        <option value="">Select guest count</option>
+                        <option>Under 50</option>
+                        <option>50 - 100</option>
+                        <option>100 - 200</option>
+                        <option>200 - 300</option>
+                        <option>300 - 500</option>
+                        <option>500+</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Event Location</label>
+                    <input type="text" placeholder="City or preferred venue">
+                </div>
+
+            </div>
+
+            <div class="form-group full-width">
+                <label>Tell Us More About Your Event</label>
+                <textarea rows="5" placeholder="Share your ideas, requirements or anything else we should know..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Enquiry ↗</button>
+
+            <p id="enquiryMessage"></p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <a href="corporate.html">POP THEORY</a>
+        <p>Creating experiences worth remembering.</p>
+    </footer>
+<script src="corporate-enquiry.js"></script>
+</body>
+</html>

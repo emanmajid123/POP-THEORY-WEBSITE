@@ -1,0 +1,530 @@
+
+/* WEDDING PAGE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.wedding-hero {
+    min-height: 540px;
+    padding: 110px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(120deg, #e9dfcf, #f8f5ec, #dce4d5);
+}
+
+.wedding-hero > p:first-child {
+    color: #718568;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.wedding-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    line-height: 1.15;
+    color: #394735;
+    margin-bottom: 20px;
+}
+
+.wedding-hero > p:nth-of-type(2) {
+    max-width: 500px;
+    color: #687263;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.wedding-hero .explore-btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.wedding-intro {
+    padding: 85px 20px;
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.wedding-intro > p:first-child {
+    color: #718568;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.wedding-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #394735;
+    margin-bottom: 20px;
+}
+
+.wedding-intro > p:last-child {
+    color: #687263;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* WEDDING GALLERY */
+
+.wedding-gallery {
+    padding: 80px 7%;
+    background: #fff;
+}
+
+.wedding-gallery .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px;
+    transition: 0.4s;
+}
+
+.gallery-container img:hover {
+    transform: translateY(-7px);
+}
+
+/* WEDDING THEMES */
+
+.wedding-themes {
+    padding: 85px 7%;
+    background: #F8F5EC;
+}
+
+.wedding-themes .section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.wedding-themes .section-heading p {
+    color: #718568;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.wedding-themes .section-heading h2 {
+    color: #394735;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+.theme-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+.theme-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e2e6dc;
+    transition: 0.4s;
+
+    /* Link styling */
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.theme-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.theme-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(57, 71, 53, 0.12);
+}
+
+.theme-card:hover img {
+    transform: scale(1.04);
+}
+
+.theme-info {
+    padding: 25px;
+}
+
+.theme-info h3 {
+    color: #394735;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.theme-info p {
+    color: #687263;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* PACKAGES */
+
+.wedding-packages {
+    padding: 80px 7%;
+    background: #F8F5EC;
+}
+
+.wedding-packages .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.wedding-packages .section-heading p,
+.wedding-services .section-heading p {
+    color: #718568;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.wedding-packages .section-heading h2,
+.wedding-services .section-heading h2 {
+    color: #394735;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+.package-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+    align-items: stretch;
+}
+
+.package-card {
+    background: white;
+    padding: 35px 28px;
+    border: 1px solid #e2e6dc;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(57, 71, 53, 0.10);
+}
+
+.package-card h3 {
+    color: #394735;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.package-card h2 {
+    color: #718568;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.package-card > p {
+    color: #687263;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.package-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.package-card li {
+    color: #53634D;
+    font-size: 14px;
+    padding: 11px 0;
+    border-bottom: 1px solid #edf0e9;
+}
+
+.package-card li::before {
+    content: "✓";
+    color: #718568;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.featured-package {
+    border: 2px solid #718568;
+    position: relative;
+}
+
+.featured-package > p:first-child {
+    color: #718568;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.package-btn {
+    display: block;
+    background: #718568;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.package-btn:hover {
+    background: #53634D;
+}
+
+/* ADDITIONAL SERVICES */
+
+.wedding-services {
+    padding: 85px 7%;
+}
+
+.wedding-services .section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.service-card {
+    background: #F8F5EC;
+    padding: 30px 20px;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.service-card input {
+    accent-color: #718568;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(57, 71, 53, 0.08);
+}
+
+.service-card:has(input:checked) {
+    border-color: #718568;
+    background: #edf1e8;
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    color: #394735;
+    font-family: 'Playfair Display', serif;
+    margin: 12px 0;
+}
+
+.service-card p {
+    color: #718568;
+    font-size: 13px;
+}
+
+.service-card span {
+    display: block;
+    color: #53634D;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+/* BOOKING FORM */
+
+.wedding-booking {
+    padding: 80px 7%;
+    background: #e9dfcf;
+}
+
+.wedding-booking .section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.wedding-booking .section-heading h2 {
+    color: #394735;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.wedding-booking .section-heading p {
+    color: #687263;
+    margin-bottom: 15px;
+}
+
+.wedding-form {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(57, 71, 53, 0.08);
+}
+
+.wedding-form label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #394735;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.wedding-form input,
+.wedding-form select,
+.wedding-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce2d5;
+    border-radius: 9px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    background: white;
+}
+
+.wedding-form input:focus,
+.wedding-form select:focus,
+.wedding-form textarea:focus {
+    border-color: #718568;
+}
+
+.wedding-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.booking-extras {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.booking-extras label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-weight: 400;
+}
+
+.booking-extras input {
+    width: auto;
+    accent-color: #718568;
+}
+
+.wedding-form button {
+    width: 100%;
+    margin-top: 25px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#bookingMessage {
+    text-align: center;
+    margin-top: 20px;
+    color: #53634D;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .package-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .gallery-container,
+    .theme-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container img {
+        height: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .wedding-hero {
+        min-height: 430px;
+        padding: 75px 7%;
+    }
+
+    .wedding-hero h1 {
+        font-size: 43px;
+    }
+
+    .wedding-intro h2,
+    .wedding-packages .section-heading h2,
+    .wedding-services .section-heading h2,
+    .wedding-themes .section-heading h2,
+    .wedding-booking .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .package-container,
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .wedding-form {
+        padding: 22px;
+    }
+
+    .booking-extras {
+        grid-template-columns: 1fr;
+    }
+}
