@@ -861,3 +861,20 @@ html {
         min-width: 0;
     }
 }
+.event-card,
+.event-card:link,
+.event-card:visited,
+.event-card:hover,
+.event-card:active,
+.event-card:focus {
+    color: #394735;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent !important;
+    outline: none;
+}
+
+.event-card span,
+.event-card h3,
+.event-card p {
+    color: inherit;
+}
